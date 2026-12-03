@@ -14,7 +14,7 @@ LGTVController 是一款 Windows 桌面应用，用于控制 LG 电视的画面�
 
 ## 功能
 
-- LG WebOS 设备发现与配对，支持 LG G5 / webOS 26。
+- LG WebOS 设备发现与配对，支持 webOS 26。
 - OLED 背光、亮度、对比度、色彩与快速预设。
 - 音量、静音、唤醒、关屏、亮屏、关机。
 - VRR 信息显示 / 关闭。
