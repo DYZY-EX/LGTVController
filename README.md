@@ -4,7 +4,7 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ## 下载
 
-最新版本：`2026.1204.0639`
+最新版本：`2026.1204.0644`
 
 - [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1204.0043.exe)
 - [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1204.0043.zip)
