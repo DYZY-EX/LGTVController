@@ -12,6 +12,12 @@ LGTVController 是一款 Windows 桌面应用，用于控制 LG 电视的画面�
 
 安装包支持简体中文、无许可协议页、深色模式与高 DPI。程序跟随 Windows 浅色 / 深色主题，并适配 4K 高分屏。
 
+## 界面预览
+
+![控制台](images/dashboard.png)
+
+![画面设置](images/picture.png)
+
 ## 功能
 
 - LG webOS 设备发现与配对，支持 webOS 26；启动自动连接。
