@@ -4,10 +4,10 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ## 下载
 
-最新版本：`2026.1204.2114`
+最新版本：`2026.1204.2240`
 
-- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1204.2114.exe)
-- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1204.2114.zip)
+- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1204.2240.exe)
+- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1204.2240.zip)
 - [查看全部版本](https://github.com/DYZY-EX/LGTVController/releases)
 
 安装包支持简体中文、无许可协议页、深色模式与高 DPI；便携包解压后直接运行 `LGTVController.exe`。程序跟随 Windows 浅色 / 深色主题实时切换，并适配 4K 高分屏。
@@ -39,7 +39,7 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ### 画面设置
 
-- 基础画面参数：OLED 背光、亮度 / 黑电平、对比度、色彩，均支持滑块、预设与应用当前值。
+- 基础画面参数：OLED 背光、亮度 / 黑电平、对比度、色彩，均支持滑块、± 微调与预设按钮，调整后立即下发到电视。
 - HDMI 输入：可指定切换到 HDMI 1 / 2 / 3 / 4，每项都有对应的全局快捷键。
 - 高级画面：动态色调映射开关、杜比视界PC 开关，以及按当前信号分组列出的画面模式下拉，直接选择即可（SDR / HDR10 / 杜比视界 / HLG 各 signal 下可选模式不同）。
 - VRR 信息：在电视屏幕上显示 / 关闭 VRR 信息层（刷新率、分辨率、色彩配置），连接游戏主机或 PC 时使用。
@@ -88,7 +88,7 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ### 系统托盘
 
-- 托盘右键菜单：打开主窗口、增减亮度、开机静默启动、关闭到托盘、设置与快捷键、退出程序。
+- 托盘右键菜单：打开主窗口、开机静默启动、关闭到托盘、设置、重启软件与退出程序；菜单跟随系统深浅色并适配屏幕边缘。
 - 关闭窗口时可选择最小化到托盘而不是退出；托盘图标也可在设置中隐藏。
 - 开机自动启动，启动后自动连接最近使用的电视。
 
