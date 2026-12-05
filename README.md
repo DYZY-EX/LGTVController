@@ -4,10 +4,10 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ## 下载
 
-最新版本：`2026.1205.0349`
+最新版本：`2026.1205.1907`
 
-- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1205.0349.exe)
-- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1205.0349.zip)
+- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1205.1907.exe)
+- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1205.1907.zip)
 - [查看全部版本](https://github.com/DYZY-EX/LGTVController/releases)
 
 安装包支持简体中文、无许可协议页、深色模式与高 DPI；便携包解压后直接运行 `LGTVController.exe`。程序跟随 Windows 浅色 / 深色主题实时切换，并适配 4K 高分屏。
@@ -70,7 +70,6 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 | 分类 | 功能 | 默认组合键 |
 |---|---|---|
 | 通用 | 增加 / 降低亮度 | `Ctrl+Alt+Up` / `Ctrl+Alt+Down` |
-| 通用 | 备份数据 | `Ctrl+B` |
 | 画面设置 | VRR 信息 | `Ctrl+Alt+V` |
 | HDMI 与高级画面 | HDMI 1 / 2 / 3 / 4 | `Ctrl+Alt+Shift+5~8` |
 | HDMI 与高级画面 | 动态色调映射 | `Ctrl+Alt+Shift+T` |
