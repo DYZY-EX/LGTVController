@@ -4,10 +4,10 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ## 下载
 
-最新版本：`2026.1205.2052`
+最新版本：`2026.1206.0058`
 
-- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1205.2052.exe)
-- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1205.2052.zip)
+- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1206.0058.exe)
+- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1206.0058.zip)
 - [查看全部版本](https://github.com/DYZY-EX/LGTVController/releases)
 
 安装包支持简体中文、无许可协议页、深色模式与高 DPI；便携包解压后直接运行 `LGTVController.exe`。程序跟随 Windows 浅色 / 深色主题实时切换，并适配 4K 高分屏。
@@ -89,7 +89,7 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 - 托盘右键菜单：打开主窗口、开机静默启动、关闭到托盘、设置、重启软件与退出程序；菜单跟随系统深浅色并适配屏幕边缘。
 - 关闭窗口时可选择最小化到托盘而不是退出；托盘图标也可在设置中隐藏。
-- 开机自动启动，启动后自动连接最近使用的电视。
+- 开机静默启动：启动后不显示主窗口，仅驻留托盘，并自动连接最近使用的电视。
 
 ### 设置
 
