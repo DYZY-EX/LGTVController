@@ -4,10 +4,10 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ## 下载
 
-最新版本：`2026.1206.0629`
+最新版本：`2026.1206.0756`
 
-- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1206.0629.exe)
-- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1206.0629.zip)
+- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1206.0756.exe)
+- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1206.0756.zip)
 - [查看全部版本](https://github.com/DYZY-EX/LGTVController/releases)
 
 安装包支持简体中文、无许可协议页、深色模式与高 DPI；便携包解压后直接运行 `LGTVController.exe`。程序跟随 Windows 浅色 / 深色主题实时切换，并适配 4K 高分屏。
@@ -31,7 +31,7 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ### 控制台
 
-- 查看当前连接设备和在线状态，支持「添加设备 / 刷新状态 / 连接电视」。
+- 查看当前连接设备和在线状态，支持「添加设备 / 电视截图 / 电视信息 / 断开连接」。
 - OLED 亮度 / 背光调节：滑块、`− / +` 按钮、手动输入数值三种方式，调整后立即下发并显示当前数值。
 - 快速预设：默认 `10 / 50 / 100`，可在设置中自定义（0–100，最多 8 个，逗号分隔）。
 - 电源控制：唤醒电视（WoL）、关闭屏幕、点亮屏幕、电视关机。
