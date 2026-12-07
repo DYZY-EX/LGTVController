@@ -4,10 +4,10 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ## 下载
 
-最新版本：`2026.1206.0756`
+最新版本：`2026.1207.2004`
 
-- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1206.0756.exe)
-- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1206.0756.zip)
+- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1207.2004.exe)
+- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1207.2004.zip)
 - [查看全部版本](https://github.com/DYZY-EX/LGTVController/releases)
 
 安装包支持简体中文、无许可协议页、深色模式与高 DPI；便携包解压后直接运行 `LGTVController.exe`。程序跟随 Windows 浅色 / 深色主题实时切换，并适配 4K 高分屏。
@@ -39,9 +39,9 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ### 画面设置
 
-- 基础画面参数：OLED 背光、亮度 / 黑电平、对比度、色彩，均支持滑块、± 微调与预设按钮，调整后立即下发到电视。
+- 画面模式：按当前信号（SDR / HDR10 / HLG / 杜比视界）列出电视本机真实可用的模式，选择后立即下发并回读校验；OLED 背光 / 亮度主控制在「控制台」页。
 - HDMI 输入：可指定切换到 HDMI 1 / 2 / 3 / 4，每项都有对应的全局快捷键。
-- 高级画面：动态色调映射开关、杜比视界PC 开关，以及按当前信号分组列出的画面模式下拉，直接选择即可（SDR / HDR10 / 杜比视界 / HLG 各 signal 下可选模式不同）。
+- 高级画面：动态色调映射开关、杜比视界PC 开关，均立即下发到电视。
 - VRR 信息：在电视屏幕上显示 / 关闭 VRR 信息层（刷新率、分辨率、色彩配置），连接游戏主机或 PC 时使用。
 - OLED 面板保护：可单独关闭 TPC / GSR，提升高亮度下的观感（会增加残影风险，请自行权衡）。
 - 诊断与信息：主机与 HDMI 诊断、HDMI 信号覆盖、当前信号信息层，以及一键关闭诊断 / 信息。
