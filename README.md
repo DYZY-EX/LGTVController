@@ -4,10 +4,10 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ## 下载
 
-最新版本：`2026.1216.0917`
+最新版本：`2026.1222.0005`
 
-- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1216.0917.exe)
-- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1216.0917.zip)
+- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2026.1222.0005.exe)
+- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2026.1222.0005.zip)
 - [查看全部版本](https://github.com/DYZY-EX/LGTVController/releases)
 
 安装包支持简体中文、无许可协议页、深色模式与高 DPI；便携包解压后直接运行 `LGTVController.exe`。程序跟随 Windows 浅色 / 深色主题实时切换，并适配 4K 高分屏。
@@ -43,10 +43,8 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 - 画面模式：按当前信号（SDR / HDR10 / HLG / 杜比视界）列出电视本机真实可用的模式，选择后立即下发并回读校验；OLED 背光 / 亮度主控制在「控制台」页。
 - HDMI 输入：可指定切换到 HDMI 1 / 2 / 3 / 4，每项都有对应的全局快捷键。
-- 高级画面：动态色调映射开关、杜比视界 PC「开启 / 关闭」动作按钮（该状态电视禁止外部读取，按钮按目标值直接下发）。
+- 高级画面：动态色调映射开关、杜比视界 PC 开关（该状态电视禁止外部读取，显示本机上次下发的目标值与时间，状态以电视为准）。
 - VRR 信息：在电视屏幕上显示 / 关闭 VRR 信息层（刷新率、分辨率、色彩配置），连接游戏主机或 PC 时使用。
-- OLED 面板保护：可单独关闭 TPC / GSR，提升高亮度下的观感（会增加残影风险，请自行权衡）。
-- 诊断与信息：主机与 HDMI 诊断、HDMI 信号覆盖、当前信号信息层，以及一键关闭诊断 / 信息。
 - 当前信号：读取当前 HDMI 信号的分辨率与 HDR 格式信息层。
 
 ### 声音
@@ -58,6 +56,12 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 - 自动扫描局域网内的 webOS 电视（SSDP），也可手动添加 IP。
 - 已添加设备支持设为当前、重命名、删除；可填写 MAC 地址用于 WoL 唤醒。
+
+### 诊断与维护
+
+- 诊断与信息：主机与 HDMI 诊断、HDMI 信号覆盖、当前信号信息层，以及一键关闭诊断 / 信息。
+- 工程模式（服务菜单）：一键在电视上打开 In-Start / Ez-Adjust 菜单，可在弹窗中修改 PIN（默认 0413）并自动输入，无需手按遥控器。仅供维修调试，误改参数可能损坏电视或失去保修；软件只负责打开菜单并代输 PIN，不会自动修改任何参数。
+- OLED 面板保护：可单独关闭 TPC / GSR，提升高亮度下的观感（会增加残影风险，请自行权衡）。
 
 ### 电视截图
 
