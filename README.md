@@ -4,10 +4,10 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 
 ## 下载
 
-最新版本：`2027.0101.2045`
+最新版本：`2027.0102.2228`
 
-- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2027.0101.2045.exe)
-- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2027.0101.2045.zip)
+- [下载安装包（推荐）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Setup_v2027.0102.2228.exe)
+- [下载便携包（解压即用）](https://github.com/DYZY-EX/LGTVController/releases/latest/download/LGTVController_Portable_v2027.0102.2228.zip)
 - [查看全部版本](https://github.com/DYZY-EX/LGTVController/releases)
 
 安装包支持简体中文、无许可协议页、深色模式与高 DPI；便携包解压后直接运行 `LGTVController.exe`。程序跟随 Windows 浅色 / 深色主题实时切换，并适配 4K 高分屏。
@@ -38,7 +38,7 @@ LGTVController 是一款 Windows 桌面应用，通过局域网控制 LG webOS �
 - 快速预设：默认 `10 / 30 / 50 / 100`；可在「自定义」面板中新增、编辑、删除预设（0–100，含名称与备注，最多 8 个）。
 - 电源控制：电视开机（WoL）、关闭屏幕、点亮屏幕、电视关机。
 - 一键「电视截图」，保存 4K PNG 到截图目录。
-- 遥控器：方向键与中心 OK、返回 / 主页 / 设置，以及空中鼠标触控区（按住滑动移动电视光标，轻点确认，下方按钮返回或打开设置）。
+- 遥控器：方向键与中心 OK、返回 / 主页 / 设置，以及空中鼠标触控区（在区域内点击后开始控制电视光标，无需按住左键，轻点确认、右键退出，下方按钮返回或打开设置）。
 
 ### 画面设置
 
